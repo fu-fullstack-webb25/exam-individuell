@@ -36,6 +36,15 @@ Besvara frågorna med egna ord och utgå från dina personliga erfarenheter unde
 14. Inom vilka områden upplever du att du har utvecklats mest under projektet, och vilka områden känner du att du fortfarande behöver utvecklas inom?
 15. Om du fick ge dig själv ett råd inför projektstarten för fyra veckor sedan, vad skulle det vara och varför?
 
+### Inlämning
+
+Den individuella projektreflektionen skall lämnas in på Moodle senast
+**fredagen den 11/12 kl. 23:59**.
+
+Observera att dina svar kommer att ligga till grund för delar av den
+muntliga examinationen under kommande vecka. Du förväntas därför kunna
+förklara och utveckla dina resonemang muntligt.
+
 ## Muntlig examination
 
 Som komplement till den individuella skriftliga projektreflektionen kommer
