@@ -48,12 +48,14 @@ förklara och utveckla dina resonemang muntligt.
 ## Muntlig examination
 
 Som komplement till den individuella skriftliga projektreflektionen kommer
-du under kommande vecka att kallas till en individuell muntlig examination
-på cirka 15 minuter.
+du under tisdagen den 15/12 att kallas till en individuell muntlig examination
+på cirka 15 minuter. [Här hittar du](https://docs.google.com/spreadsheets/d/1YHmW07lizrQwOo2Jf-lCwjJ3-jq-bBjabl8o_9TjLuY/edit?usp=sharing) schemat.
 
 Syftet med examinationen är att säkerställa din individuella förståelse
 för projektets tekniska lösningar, din egen arbetsinsats samt de
 kunskaper och färdigheter som du har utvecklat under kursen.
+
+[Länk till muntan](https://teams.microsoft.com/meet/3679356791315910?p=kD9U05vF8FFpoy88NZ).
 
 ### Examinationens innehåll
 
